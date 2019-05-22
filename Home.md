@@ -1,0 +1,2 @@
+Welcome to the Potato-Invaders wiki!
+The current code is the initial release. It is currently a very basic game. What I am currently trying to implement is a level system that gradually increases difficulty as you clear each level.
